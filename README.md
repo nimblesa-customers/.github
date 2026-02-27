@@ -1,2 +1,2 @@
 # .github
-Nimble SA .github metarepository
+Nimble SA Customers .github metarepository
